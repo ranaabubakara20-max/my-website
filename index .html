@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CasaCraft | Interior Design Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#home" class="logo">CASA<span>CRAFT.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-btn">Let's Talk</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">WELCOME TO CASACRAFT STUDIO</p>
+
+        <h1>Designing Spaces,<br>
+            <span>Creating Stories.</span>
+        </h1>
+
+        <p class="hero-description">
+            We transform ordinary spaces into extraordinary experiences
+            with creativity, elegance and timeless interior design.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary">Explore Our Work</a>
+            <a href="#contact" class="btn btn-outline">Get Consultation</a>
+        </div>
+    </div>
+
+    <div class="hero-overlay"></div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section-padding" id="about">
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+             alt="Beautiful modern interior">
+    </div>
+
+    <div class="about-content">
+        <p class="subtitle">ABOUT OUR STUDIO</p>
+
+        <h2>We Create Spaces <span>That Inspire.</span></h2>
+
+        <p>
+            At CasaCraft, we believe every space tells a story.
+            Our passion is transforming interiors into beautiful,
+            functional and comfortable environments.
+        </p>
+
+        <p>
+            From modern homes to luxurious offices, we combine
+            creativity, craftsmanship and attention to detail
+            to bring your vision to life.
+        </p>
+
+        <a href="#contact" class="btn btn-primary">Discover More</a>
+
+        <div class="stats">
+            <div>
+                <h3>10+</h3>
+                <p>Years Experience</p>
+            </div>
+
+            <div>
+                <h3>250+</h3>
+                <p>Projects Done</p>
+            </div>
+
+            <div>
+                <h3>200+</h3>
+                <p>Happy Clients</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services section-padding" id="services">
+
+    <div class="section-heading">
+        <p class="subtitle">WHAT WE OFFER</p>
+        <h2>Our Exclusive <span>Services</span></h2>
+        <p>Beautiful designs created around your lifestyle.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="service-icon">⌂</div>
+            <h3>Residential Design</h3>
+            <p>Elegant and comfortable living spaces designed for modern lifestyles.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">▤</div>
+            <h3>Commercial Design</h3>
+            <p>Professional commercial interiors that inspire productivity.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">▣</div>
+            <h3>Living Room Design</h3>
+            <p>Beautiful living rooms with a perfect blend of style and comfort.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">◈</div>
+            <h3>Bedroom Design</h3>
+            <p>Peaceful bedroom interiors designed for relaxation.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">♨</div>
+            <h3>Kitchen Design</h3>
+            <p>Functional and stylish kitchens with smart space planning.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">▥</div>
+            <h3>Office Design</h3>
+            <p>Modern office spaces that encourage creativity and teamwork.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section class="portfolio section-padding" id="portfolio">
+
+    <div class="section-heading">
+        <p class="subtitle">OUR RECENT PROJECTS</p>
+        <h2>Explore Our <span>Portfolio</span></h2>
+        <p>A collection of spaces designed with passion.</p>
+    </div>
+
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="living">Living Room</button>
+        <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+        <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+        <button class="filter-btn" data-filter="office">Office</button>
+    </div>
+
+    <div class="portfolio-grid">
+
+        <div class="portfolio-item" data-category="living">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Living room">
+            <div class="portfolio-info">
+                <h3>Luxury Living Room</h3>
+                <p>Residential Design</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="bedroom">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=85" alt="Bedroom">
+            <div class="portfolio-info">
+                <h3>Modern Bedroom</h3>
+                <p>Bedroom Design</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="kitchen">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Kitchen">
+            <div class="portfolio-info">
+                <h3>Elegant Kitchen</h3>
+                <p>Kitchen Design</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="office">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85" alt="Office">
+            <div class="portfolio-info">
+                <h3>Creative Workspace</h3>
+                <p>Office Design</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="living">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85" alt="Modern lounge">
+            <div class="portfolio-info">
+                <h3>Minimalist Lounge</h3>
+                <p>Living Room</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="bedroom">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=85" alt="Luxury bedroom">
+            <div class="portfolio-info">
+                <h3>Luxury Bedroom</h3>
+                <p>Bedroom Design</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section class="reviews section-padding" id="reviews">
+
+    <div class="section-heading">
+        <p class="subtitle">CLIENT TESTIMONIALS</p>
+        <h2>What Our Clients <span>Say</span></h2>
+        <p>Our clients' happiness is our biggest achievement.</p>
+    </div>
+
+    <div class="review-container">
+
+        <button class="slider-btn" id="prevBtn" aria-label="Previous review">❮</button>
+
+        <div class="review-card">
+            <div class="stars" id="reviewStars">★★★★★</div>
+
+            <p class="review-text" id="reviewText">
+                CasaCraft completely transformed our home.
+                The attention to detail was incredible!
+            </p>
+
+            <h3 id="reviewName">Sarah Ahmed</h3>
+            <span id="reviewRole">Homeowner</span>
+        </div>
+
+        <button class="slider-btn" id="nextBtn" aria-label="Next review">❯</button>
+
+    </div>
+
+    <div class="slider-dots" id="sliderDots"></div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact section-padding" id="contact">
+
+    <div class="contact-info">
+        <p class="subtitle">GET IN TOUCH</p>
+
+        <h2>Let's Create Something <span>Beautiful Together.</span></h2>
+
+        <p>
+            Have a project in mind? Contact us today and
+            let's discuss how we can transform your space.
+        </p>
+
+        <div class="contact-detail">
+            <h4>📍 Address</h4>
+            <p>Multan, Punjab, Pakistan</p>
+        </div>
+
+        <div class="contact-detail">
+            <h4>✉ Email</h4>
+            <p>hello@casacraft.com</p>
+        </div>
+
+        <div class="contact-detail">
+            <h4>☎ Phone</h4>
+            <p>+92 300 1234567</p>
+        </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+        <h3>Send Us A Message</h3>
+
+        <input type="text" id="name" placeholder="Your Full Name" required>
+
+        <input type="email" id="email" placeholder="Your Email Address" required>
+
+        <input type="tel" id="phone" placeholder="Your Phone Number" required>
+
+        <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <a href="#home" class="logo">CASA<span>CRAFT.</span></a>
+
+            <p>
+                Creating beautiful spaces with creativity,
+                passion and timeless elegance.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Our Services</h3>
+            <a href="#services">Residential Design</a>
+            <a href="#services">Commercial Design</a>
+            <a href="#services">Kitchen Design</a>
+            <a href="#services">Office Design</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Follow Us</h3>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            <a href="https://www.pinterest.com/" target="_blank">Pinterest</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 CasaCraft Interior Design. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
